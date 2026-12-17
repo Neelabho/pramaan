@@ -4,6 +4,8 @@
 
 Pramaan is a retrieval-augmented QA system over the **Bharatiya Nyaya Sanhita, 2023 (BNS)**, the law that replaced the Indian Penal Code on 1 July 2024. Most RAG demos stop at "the model added citations". Pramaan goes one step further: a local NLI model reads each cited section and **removes any sentence the statute does not actually support**, and the system **abstains** when nothing survives.
 
+![Pramaan answering a colloquial question with section citations](docs/screenshot.jpg)
+
 It runs fully offline on a laptop (built and measured on a 24 GB M-series Mac): no API keys, no cloud, no per-query cost.
 
 
