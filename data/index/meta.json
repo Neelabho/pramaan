@@ -1,0 +1,5 @@
+{
+  "embed_model": "qwen3-embedding:0.6b",
+  "chunks": 476,
+  "dim": 1024
+}

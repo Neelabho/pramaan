@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pramaan — verified answers from the Bharatiya Nyaya Sanhita</title>
+  <meta name="description" content="Ask questions about India's new criminal code. Every sentence is checked against the section it cites, on your own machine.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%231d3557'/><text x='16' y='22' font-size='17' text-anchor='middle' fill='%23f6f1e7' font-family='Georgia'>§</text></svg>">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="/">
+      <span class="mark">§</span>
+      <span><strong>Pramaan</strong><small>प्रमाण · proof</small></span>
+    </a>
+    <nav>
+      <button class="tab active" data-view="ask">Ask</button>
+      <button class="tab" data-view="browse">Browse the Sanhita</button>
+      <a class="tab" href="/docs" target="_blank" rel="noopener">API</a>
+    </nav>
+    <div id="status" class="status" title="Local model status"><span class="dot"></span><span class="label">checking…</span></div>
+  </header>
+
+  <main>
+    <section id="view-ask" class="view">
+      <div class="hero">
+        <h1>Ask India's new criminal code.<br><em>Every sentence checked.</em></h1>
+        <p class="lede">Answers come only from the text of the Bharatiya Nyaya Sanhita, 2023. A local NLI model checks each sentence against the section it cites and removes what it cannot verify. Nothing leaves your computer.</p>
+        <form id="ask-form" class="ask">
+          <input id="q" name="q" autocomplete="off" maxlength="500" placeholder="e.g. What is the punishment for snatching?" aria-label="Your question">
+          <button type="submit" id="ask-btn">Ask</button>
+        </form>
+        <div class="chips" id="examples">
+          <button>What is the punishment for murder?</button>
+          <button>Is attempting suicide still a crime?</button>
+          <button>What counts as organised crime?</button>
+          <button>Punishment for hit-and-run deaths</button>
+          <button>What is community service under BNS?</button>
+          <button>Is sedition still an offence?</button>
+        </div>
+      </div>
+
+      <div id="result" class="result" hidden>
+        <article class="answer-card">
+          <div class="answer-head">
+            <span class="kicker">Answer</span>
+            <span id="badge" class="badge"></span>
+          </div>
+          <div id="draft" class="draft"></div>
+          <div id="answer" class="answer"></div>
+          <details id="report" class="report">
+            <summary>Verification report</summary>
+            <ol id="sentences"></ol>
+            <p class="legend"><span class="v supported">verified</span> <span class="v uncited">supported but uncited</span> <span class="v unsupported">not supported</span> <span class="v contradicted">contradicted</span> — scores are the NLI model's entailment probability against the best-matching passage of the cited section.</p>
+          </details>
+          <p id="meta" class="meta"></p>
+        </article>
+        <aside class="sources">
+          <h2>Sections used</h2>
+          <div id="sources"></div>
+        </aside>
+      </div>
+      <p class="disclaimer">Pramaan is a study aid, not legal advice. It reads only the BNS text (as on 6 Oct 2025, from India Code) and can be wrong. For a real matter, consult a lawyer.</p>
+    </section>
+
+    <section id="view-browse" class="view" hidden>
+      <div class="browse-head">
+        <h1>The Bharatiya Nyaya Sanhita, 2023</h1>
+        <input id="filter" placeholder="Filter by section number or title…" aria-label="Filter sections">
+      </div>
+      <div class="browse">
+        <ol id="toc" class="toc"></ol>
+        <article id="reader" class="reader"><p class="muted">Pick a section to read it.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

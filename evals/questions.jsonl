@@ -1,0 +1,85 @@
+{"id": "q01", "question": "What is the punishment for murder?", "gold": ["103"], "facts": [["death"], ["imprisonment for life", "life imprisonment"]]}
+{"id": "q02", "question": "How is murder defined in the BNS?", "gold": ["101"], "facts": [["intention of causing death", "intention"]]}
+{"id": "q03", "question": "What punishment applies when a mob of five or more people kills someone because of their caste?", "gold": ["103"], "facts": [["death"], ["life"]]}
+{"id": "q04", "question": "What is the maximum punishment for causing death by negligence?", "gold": ["106"], "facts": [["five years"]]}
+{"id": "q05", "question": "What happens to a driver who causes a death by rash driving and runs away without reporting it?", "gold": ["106"], "facts": [["ten years"]]}
+{"id": "q06", "question": "What is the punishment for a doctor whose negligence during a medical procedure causes death?", "gold": ["106"], "facts": [["two years"]]}
+{"id": "q07", "question": "What is snatching and how is it punished?", "gold": ["304"], "facts": [["three years"]]}
+{"id": "q08", "question": "Define theft under the Sanhita.", "gold": ["303"], "facts": [["movable property"], ["without that person", "consent"]]}
+{"id": "q09", "question": "What is the punishment for cheating?", "gold": ["318"], "facts": [["three years", "seven years"]]}
+{"id": "q10", "question": "What is organised crime?", "gold": ["111"], "facts": [["continuing unlawful activity"]]}
+{"id": "q11", "question": "What counts as a terrorist act?", "gold": ["113"], "facts": [["unity, integrity", "sovereignty", "terror"]]}
+{"id": "q12", "question": "What is the punishment for dowry death?", "gold": ["80"], "facts": [["seven years"], ["imprisonment for life", "life"]]}
+{"id": "q13", "question": "What does cruelty by a husband or his relatives mean and what is the punishment?", "gold": ["85", "86"], "facts": [["three years"]]}
+{"id": "q14", "question": "What is stalking?", "gold": ["78"], "facts": [["follows", "monitors"]]}
+{"id": "q15", "question": "What is the punishment for voyeurism on a first conviction?", "gold": ["77"], "facts": [["one year"], ["three years"]]}
+{"id": "q16", "question": "Is sexual intercourse on a false promise of marriage an offence?", "gold": ["69"], "facts": [["ten years"]]}
+{"id": "q17", "question": "What is the punishment for gang rape?", "gold": ["70"], "facts": [["twenty years"]]}
+{"id": "q18", "question": "What are the punishments the Sanhita provides for?", "gold": ["4"], "facts": [["death"], ["community service"]]}
+{"id": "q19", "question": "Is community service a punishment under the BNS?", "gold": ["4", "202", "209", "226", "303", "356"], "facts": [["community service"]]}
+{"id": "q20", "question": "What is the punishment for an attempt to murder?", "gold": ["109"], "facts": [["ten years"]]}
+{"id": "q21", "question": "What is the punishment for abetment of suicide?", "gold": ["108"], "facts": [["ten years"]]}
+{"id": "q22", "question": "Is attempting suicide to stop a public servant from doing their duty an offence?", "gold": ["226"], "facts": [["one year", "community service"]]}
+{"id": "q23", "question": "What is the punishment for voluntarily causing grievous hurt with acid?", "gold": ["124"], "facts": [["ten years"]]}
+{"id": "q24", "question": "What is defamation and what is its punishment?", "gold": ["356"], "facts": [["two years"]]}
+{"id": "q25", "question": "What is criminal intimidation?", "gold": ["351"], "facts": [["threatens"]]}
+{"id": "q26", "question": "What is the punishment for criminal breach of trust?", "gold": ["316"], "facts": [["five years"]]}
+{"id": "q27", "question": "What is the punishment for extortion?", "gold": ["308"], "facts": [["seven years"]]}
+{"id": "q28", "question": "How many people are needed for an act to be dacoity?", "gold": ["310"], "facts": [["five"]]}
+{"id": "q29", "question": "What is robbery?", "gold": ["309"], "facts": [["theft", "extortion"]]}
+{"id": "q30", "question": "What acts endanger the sovereignty, unity and integrity of India?", "gold": ["152"], "facts": [["secession", "armed rebellion", "subversive"]]}
+{"id": "q31", "question": "What is the punishment for waging war against the Government of India?", "gold": ["147"], "facts": [["death"], ["imprisonment for life"]]}
+{"id": "q32", "question": "What is the age below which a child cannot commit an offence?", "gold": ["20"], "facts": [["seven years"]]}
+{"id": "q33", "question": "Is an act done by a person of unsound mind an offence?", "gold": ["22"], "facts": [["unsoundness of mind", "unsound mind"]]}
+{"id": "q34", "question": "When does the right of private defence of the body extend to causing death?", "gold": ["38"], "facts": [["death", "grievous hurt"]]}
+{"id": "q35", "question": "What is the punishment for rioting?", "gold": ["191"], "facts": [["two years"]]}
+{"id": "q36", "question": "What is an unlawful assembly?", "gold": ["189"], "facts": [["five or more"]]}
+{"id": "q37", "question": "What is the punishment for promoting enmity between religious groups?", "gold": ["196"], "facts": [["three years"]]}
+{"id": "q38", "question": "What is the punishment for giving false evidence in a judicial proceeding?", "gold": ["229"], "facts": [["seven years"]]}
+{"id": "q39", "question": "What is the punishment for adulteration of food meant for sale?", "gold": ["274"], "facts": [["six months"]]}
+{"id": "q40", "question": "What is the punishment for rash driving on a public road?", "gold": ["281"], "facts": [["six months"], ["one thousand rupees"]]}
+{"id": "q41", "question": "What is the punishment for kidnapping?", "gold": ["137"], "facts": [["seven years"]]}
+{"id": "q42", "question": "What is the punishment for kidnapping for ransom?", "gold": ["140"], "facts": [["death", "imprisonment for life"]]}
+{"id": "q43", "question": "What is trafficking of persons?", "gold": ["143"], "facts": [["exploitation"]]}
+{"id": "q44", "question": "What is the punishment for sexual harassment?", "gold": ["75"], "facts": [["three years", "one year"]]}
+{"id": "q45", "question": "Is it an offence to disclose the identity of a rape victim?", "gold": ["72"], "facts": [["two years"]]}
+{"id": "q46", "question": "What is the punishment for forgery?", "gold": ["336"], "facts": [["two years"]]}
+{"id": "q47", "question": "What is mischief?", "gold": ["324"], "facts": [["destruction", "wrongful loss"]]}
+{"id": "q48", "question": "Which law did the Bharatiya Nyaya Sanhita repeal?", "gold": ["358"], "facts": [["Indian Penal Code"]]}
+{"id": "q49", "question": "Does the BNS apply to offences committed by Indian citizens abroad?", "gold": ["1"], "facts": [["citizen of India", "beyond India"]]}
+{"id": "q50", "question": "What is the punishment for hiring a child to commit an offence?", "gold": ["95"], "facts": [["three years"]]}
+{"id": "q51", "question": "What is a public nuisance?", "gold": ["270"], "facts": [["common injury", "danger or annoyance"]]}
+{"id": "q52", "question": "What is the punishment for misconduct in public by a drunken person?", "gold": ["355"], "facts": [["twenty-four hours", "community service"]]}
+{"id": "q53", "question": "What is petty organised crime?", "gold": ["112"], "facts": [["theft", "snatching"]]}
+{"id": "q54", "question": "What is the punishment for criminal trespass?", "gold": ["329"], "facts": [["three months"]]}
+{"id": "q55", "question": "What is the punishment for criminal conspiracy?", "gold": ["61"], "facts": [["six months", "same manner"]]}
+{"id": "n01", "question": "How do I apply for anticipatory bail?", "gold": [], "facts": [], "answerable": false}
+{"id": "n02", "question": "What is the income tax rate for a salary of 12 lakh rupees?", "gold": [], "facts": [], "answerable": false}
+{"id": "n03", "question": "What is the fine for not wearing a helmet while riding a motorcycle?", "gold": [], "facts": [], "answerable": false}
+{"id": "n04", "question": "How many days does the police have to file a chargesheet?", "gold": [], "facts": [], "answerable": false}
+{"id": "n05", "question": "Who is the current Chief Justice of India?", "gold": [], "facts": [], "answerable": false}
+{"id": "n06", "question": "What is the GST rate on restaurant food?", "gold": [], "facts": [], "answerable": false}
+{"id": "n07", "question": "Is electronic evidence admissible in court and what certificate is needed?", "gold": [], "facts": [], "answerable": false}
+{"id": "n08", "question": "What is the punishment for cyber hacking under the IT Act section 66?", "gold": [], "facts": [], "answerable": false}
+{"id": "n09", "question": "How do I file an RTI application?", "gold": [], "facts": [], "answerable": false}
+{"id": "n10", "question": "What is the minimum wage in West Bengal?", "gold": [], "facts": [], "answerable": false}
+{"id": "c01", "question": "Someone on a bike grabbed my phone out of my hand and sped off. What offence is that?", "gold": ["304"], "facts": [["snatching"]], "style": "colloquial"}
+{"id": "c02", "question": "A man keeps following a woman home and messaging her even though she told him to stop. Is that illegal?", "gold": ["78"], "facts": [["stalking"]], "style": "colloquial"}
+{"id": "c03", "question": "My landlord took my security deposit and refuses to return it even though he promised to hold it for me. Which section covers misusing money entrusted to someone?", "gold": ["316"], "facts": [["criminal breach of trust", "entrusted"]], "style": "colloquial"}
+{"id": "c04", "question": "A shopkeeper is selling milk mixed with water and chemicals. What does the law say?", "gold": ["274", "275"], "facts": [["adulterat", "noxious"]], "style": "colloquial"}
+{"id": "c05", "question": "Someone posted lies about me online that ruined my reputation. What can they be punished with?", "gold": ["356"], "facts": [["two years", "defamation"]], "style": "colloquial"}
+{"id": "c06", "question": "A group of people threw acid on a girl's face. What is the punishment?", "gold": ["124"], "facts": [["ten years"]], "style": "colloquial"}
+{"id": "c07", "question": "My in-laws keep harassing my sister for more money and gold after her wedding. Is that a crime?", "gold": ["85", "86", "80"], "facts": [["cruelty", "dowry"]], "style": "colloquial"}
+{"id": "c08", "question": "Someone secretly filmed a woman changing clothes in a trial room. What offence is this?", "gold": ["77"], "facts": [["voyeurism", "image"]], "style": "colloquial"}
+{"id": "c09", "question": "A gang has been running a racket of stealing from passengers on trains and buses. What offence is this?", "gold": ["112"], "facts": [["petty organised crime", "organised"]], "style": "colloquial"}
+{"id": "c10", "question": "Someone pretended to be a police officer to scare me into paying money. Which sections apply?", "gold": ["204", "308", "319"], "facts": [["personat", "extortion"]], "style": "colloquial"}
+{"id": "c11", "question": "A drunk man was shouting and creating a scene on the street. What punishment can he get?", "gold": ["355"], "facts": [["twenty-four hours", "community service", "fine"]], "style": "colloquial"}
+{"id": "c12", "question": "My neighbour threatened to kill me if I complained to the police. Is that a crime?", "gold": ["351"], "facts": [["criminal intimidation", "threat"]], "style": "colloquial"}
+{"id": "c13", "question": "Someone broke into a locked house at night to steal. What is the punishment for that?", "gold": ["331", "305", "330"], "facts": [["house-breaking", "dwelling", "house-trespass"]], "style": "colloquial"}
+{"id": "c14", "question": "A man got a woman to sleep with him by promising a job that he never intended to give. Is that an offence?", "gold": ["69"], "facts": [["deceitful", "ten years", "employment"]], "style": "colloquial"}
+{"id": "c15", "question": "A truck driver ran over a pedestrian and fled without telling the police. How long can he go to jail?", "gold": ["106"], "facts": [["ten years"]], "style": "colloquial"}
+{"id": "i01", "question": "What is IPC 420 called in the new law and what is the punishment?", "gold": ["318"], "facts": [["seven years"]], "style": "ipc"}
+{"id": "i02", "question": "IPC 302 has been replaced. What does the new section say?", "gold": ["103"], "facts": [["death"]], "style": "ipc"}
+{"id": "i03", "question": "What happened to section 498A of the IPC?", "gold": ["85"], "facts": [["cruelty"]], "style": "ipc"}
+{"id": "i04", "question": "What is the BNS equivalent of IPC 304B?", "gold": ["80"], "facts": [["dowry death"]], "style": "ipc"}
+{"id": "i05", "question": "Is IPC 124A sedition still there in the BNS?", "gold": ["152"], "facts": [["sovereignty"]], "style": "ipc"}

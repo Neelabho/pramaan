@@ -1,0 +1,56 @@
+[project]
+name = "pramaan"
+version = "0.1.0"
+description = "Verified-citation RAG over India's new criminal code, running fully on local models"
+readme = "README.md"
+authors = [
+    { name = "Neelabho" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.168.1",
+    "httpx>=0.29.0",
+    "mcp>=2.3.0",
+    "numpy>=2.5.5",
+    "pydantic>=2.14.4",
+    "pymupdf>=2.2",
+    "torch>=2.15.0",
+    "transformers>=5.27.1",
+    "uvicorn[standard]>=0.58.0",
+]
+
+[project.scripts]
+pramaan = "pramaan.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/pramaan/prompts.py" = ["E501"]
+"src/pramaan/retrieve.py" = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+# Linux (CI, Docker) gets the CPU-only PyTorch wheel instead of the multi-GB CUDA build.
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
